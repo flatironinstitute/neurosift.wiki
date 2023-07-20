@@ -1,0 +1,46 @@
+DANDISET: [000003 0.230629.1955](https://gui.dandiarchive.org/#/dandiset/000003/0.230629.1955) 
+
+[sub-YutaMouse33](https://gui.dandiarchive.org/#/dandiset/000003/0.230629.1955/files?location=sub-YutaMouse33)/sub-YutaMouse33_ses-YutaMouse33-150222_behavior+ecephys.nwb
+
+Physiological Properties and Behavioral Correlates of Hippocampal Granule Cells and Mossy Cells
+
+https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/c86/cdf/c86cdfba-e1af-45a7-8dfd-d243adc20ced
+
+ElectricalSeries, TimeSeries, SpatialSeries, TimeIntervals, LFP, DecompositionSeries, 68 Units
+
+---
+
+DANDISET: [000458 0.230317.0039](https://gui.dandiarchive.org/#/dandiset/000458/0.230317.0039) 
+
+[sub-569068](https://gui.dandiarchive.org/#/dandiset/000458/0.230317.0039/files?location=sub-569068)/sub-569068_ses-20210304_behavior+ecephys.nwb
+
+Simultaneous electroencephalography, extracellular electrophysiology, and cortical electrical stimulation in head-fixed mice
+
+https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/544/745/5447455e-49ec-4ce0-9a64-4cad767bef7b
+
+EEG, LFP, running speed, 338 Units, 2.5 hr
+
+---
+
+DANDISET: [000582 draft](https://gui.dandiarchive.org/#/dandiset/000582/draft) 
+
+[sub-10073](https://gui.dandiarchive.org/#/dandiset/000582/draft/files?location=sub-10073)/sub-10073_ses-17010302_behavior.nwb
+
+Conjunctive Representation of Position, Direction, and Velocity in Entorhinal Cortex
+
+https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/a63/6de/a636de8b-7c90-4a41-94be-9da3de53cf82
+
+Position/SpatialSeriesLED1, 8 Units (small raster plot), 10 min
+
+---
+
+DANDISET: [000238 0.230316.1519](https://gui.dandiarchive.org/#/dandiset/000238/0.230316.1519) 
+
+[sub-RSpinal-Random-Wave-01](https://gui.dandiarchive.org/#/dandiset/000238/0.230316.1519/files?location=sub-RSpinal-Random-Wave-01)/sub-RSpinal-Random-Wave-01_ses-20210724T194543_behavior+ophys.nwb
+
+Thermoregulatory Responses Reticulospinal system
+
+https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/a93/0bb/a930bb36-4e47-4158-bc61-6d4a8e77ec9b
+
+50 TwoPhotonSeries, 50 RoiResponseSeries, 1 ImageSegmentation (pixel_mask rather than image_mask), 9 minutes, 
+
