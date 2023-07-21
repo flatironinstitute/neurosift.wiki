@@ -49,3 +49,13 @@ https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s
 Example with .json files (for testing DANDI GUI)
 
 https://dandiarchive.org/dandiset/000026/draft/files?location=sub-EXC022%2Fses-MRI%2Fanat
+
+---
+
+Example video files in DANDI
+
+This one does play inline (mkv format)
+https://dandiarchive.org/dandiset/000231/0.220904.1554/files?location=sub-219CR%2Fsub-219CR_ses-20190403T123013_behavior%2Bimage
+
+This one does not (avi format)
+https://dandiarchive.org/dandiset/000568/0.230705.1633/files?location=sub-fCamk1%2Fsub-fCamk1_ses-fCamk1-200827-sess9-no-raw-data_behavior%2Becephys%2Bimage%2Bogen
