@@ -44,3 +44,8 @@ https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s
 
 50 TwoPhotonSeries, 50 RoiResponseSeries, 1 ImageSegmentation (pixel_mask rather than image_mask), 9 minutes, 
 
+---
+
+Example with .json files (for testing DANDI GUI)
+
+https://dandiarchive.org/dandiset/000026/draft/files?location=sub-EXC022%2Fses-MRI%2Fanat
