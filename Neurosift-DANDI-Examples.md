@@ -10,6 +10,9 @@ https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s
 
 See: https://github.com/flatironinstitute/neurosift/issues/93
 
+Here's the one Cody uses as a reference:
+https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/14a/556/14a55630-cce3-4318-913a-d6d637ac9f4b&tab=view:PSTH%7C/intervals/trials
+
 **TwoPhoton example**
 
 DANDISET: [000048 draft](https://gui.dandiarchive.org/#/dandiset/000048/draft) 
