@@ -10,11 +10,15 @@ https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s
 
 GH Issue: https://github.com/flatironinstitute/neurosift/issues/21
 
+---
+
 **SpatialSeries**
 
 https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/c86/cdf/c86cdfba-e1af-45a7-8dfd-d243adc20ced&tab=neurodata-items:neurodata-item:/acquisition/position_sensor0|SpatialSeries@view:X/Y|/acquisition/position_sensor0&tab-time=0,384,117.50619637750238
 
 ![image](https://github.com/flatironinstitute/neurosift/assets/3679296/dfb3e1b8-046d-4390-afac-657f9c3f930c)
+
+---
 
 **LabeledEvents example**
 
@@ -22,26 +26,96 @@ https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s
 
 [Here's one with synchronized views](https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/80d/c44/80dc4460-7652-4b88-97ce-69a7e8be5d60&tab=neurodata-items:neurodata-item:/processing/behavior/RewardEventsLinearTrack%7CLabeledEvents@neurodata-item:/processing/behavior/LinearMazePositionTracking/SpatialSeriesRaw%7CSpatialSeries@view:X/Y%7C/processing/behavior/LinearMazePositionTracking/SpatialSeriesRaw)
 
-**PSTH example**
+---
+
+**TwoPhotonSeries**
+
+https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/368/fa7/368fa71e-4c93-4f7e-af15-06776ca07f34&tab=neurodata-item:/acquisition/TwoPhotonSeries1|TwoPhotonSeries&tab-time=10.098519662000001,6361.5098989352,750.7224614147053
+
+![image](https://github.com/flatironinstitute/neurosift/assets/3679296/120e66ee-7385-451c-be92-7e48a52c534f)
+
+GH Issue: https://github.com/flatironinstitute/neurosift/issues/73
+
+---
+
+**TimeSeries**
+
+https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/c86/cdf/c86cdfba-e1af-45a7-8dfd-d243adc20ced&tab=neurodata-item:/acquisition/ch_SsolL|TimeSeries&tab-time=43.82871078730636,95.27484222730642,72.51887941685835
+
+![image](https://github.com/flatironinstitute/neurosift/assets/3679296/47a35511-d59a-4948-ae97-807183f1a8a1)
+
+---
+
+**TimeIntervals**
+
+https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/368/fa7/368fa71e-4c93-4f7e-af15-06776ca07f34&tab=neurodata-item:/intervals/Clip|TimeIntervals
+
+![image](https://github.com/flatironinstitute/neurosift/assets/3679296/c403b761-677a-4a9f-8f67-e65d5dbaca4e)
+
+![image](https://github.com/flatironinstitute/neurosift/assets/3679296/c7de459c-1495-4593-9961-eae26ba90b08)
+
+---
+
+**PSTH**
 
 https://dandiarchive.org/dandiset/000128/0.220113.0400/files?location=sub-Jenkins
 
-https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/df3/e3f/df3e3f73-50ab-42b4-8827-82664ddd474a
+https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/df3/e3f/df3e3f73-50ab-42b4-8827-82664ddd474a&tab=view:PSTH|/intervals/trials
+
+![image](https://github.com/flatironinstitute/neurosift/assets/3679296/d889d459-9052-4ea0-b378-b6b5ad2fbf30)
 
 See: https://github.com/flatironinstitute/neurosift/issues/93
 
 Here's the one Cody uses as a reference:
 https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/14a/556/14a55630-cce3-4318-913a-d6d637ac9f4b&tab=view:PSTH%7C/intervals/trials
 
-**TwoPhoton example**
+---
 
-DANDISET: [000048 draft](https://gui.dandiarchive.org/#/dandiset/000048/draft) 
+**ElectricalSeries**
 
-[sub-222549](https://gui.dandiarchive.org/#/dandiset/000048/draft/files?location=sub-222549)/sub-222549_ecephys+ophys.nwb
+https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/c86/cdf/c86cdfba-e1af-45a7-8dfd-d243adc20ced&tab=neurodata-item:/acquisition/ElectricalSeries|ElectricalSeries&tab-time=0,0.05385543094453243,0.009716474540105546
 
-Electrical and optical physiology in in vivo population-scale two-photon calcium imaging
+![image](https://github.com/flatironinstitute/neurosift/assets/3679296/0beb2467-0423-4e8d-9b7e-a332cbabe24f)
 
-https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/bd8/95b/bd895bc6-7a8f-46c0-8564-d94fd4a0b690
+---
+
+**LabeledEvents**
+
+https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/80d/c44/80dc4460-7652-4b88-97ce-69a7e8be5d60&tab=neurodata-item:/processing/behavior/RewardEventsLinearTrack|LabeledEvents&tab-time=5731.0227,10222.015166753623,9596.949592555065
+
+![image](https://github.com/flatironinstitute/neurosift/assets/3679296/4c38c138-411a-4330-a1c2-aef199daf3a0)
+
+---
+
+**ImageSeries**
+
+https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/8cf/38e/8cf38e36-6cd8-4c10-9d74-c2e6be70f019&dandi-asset=https://api.dandiarchive.org/api/dandisets/000568/versions/0.230705.1633/assets/9fc5a60e-af09-4099-ac22-ee54211f55e4/&tab=neurodata-item:/acquisition/ImageSeriesTrackingVideo1|ImageSeries
+
+![image](https://github.com/flatironinstitute/neurosift/assets/3679296/7ebcfba7-0d8a-4766-9978-626400a9cce6)
+
+GH Issue: https://github.com/flatironinstitute/neurosift/issues/60
+
+---
+
+**RasterPlot**
+
+https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/c86/cdf/c86cdfba-e1af-45a7-8dfd-d243adc20ced&tab=view:RasterPlot|/units&tab-time=0.0018000000000029104,239.58180000000007,96.43037142857143
+
+![image](https://github.com/flatironinstitute/neurosift/assets/3679296/ae07e2c4-a30e-4325-9fdf-e14e20309d09)
+
+---
+
+**Autocorrelograms**
+
+https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/c86/cdf/c86cdfba-e1af-45a7-8dfd-d243adc20ced&tab=view:Autocorrelograms|/units
+
+![image](https://github.com/flatironinstitute/neurosift/assets/3679296/791ffeee-7ce1-4a73-969e-705fe37cf44a)
+
+**Images**
+
+https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/368/fa7/368fa71e-4c93-4f7e-af15-06776ca07f34&tab=neurodata-item:/processing/ophys/SegmentationImages1|Images
+
+![image](https://github.com/flatironinstitute/neurosift/assets/3679296/37745160-d066-4d91-aef7-e70bf5864542)
 
 ---
 
