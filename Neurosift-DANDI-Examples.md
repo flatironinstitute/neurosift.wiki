@@ -2,6 +2,8 @@
 
 https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/80d/c44/80dc4460-7652-4b88-97ce-69a7e8be5d60&tab=neurodata-item:/processing/behavior/RewardEventsLinearTrack|LabeledEvents
 
+Here's one with synchronized views: https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/80d/c44/80dc4460-7652-4b88-97ce-69a7e8be5d60&tab=neurodata-items:neurodata-item:/processing/behavior/RewardEventsLinearTrack%7CLabeledEvents@neurodata-item:/processing/behavior/LinearMazePositionTracking/SpatialSeriesRaw%7CSpatialSeries@view:X/Y%7C/processing/behavior/LinearMazePositionTracking/SpatialSeriesRaw
+
 **PSTH example**
 
 https://dandiarchive.org/dandiset/000128/0.220113.0400/files?location=sub-Jenkins
