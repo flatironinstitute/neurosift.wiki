@@ -1,3 +1,21 @@
+**ImageSegmentation**
+
+https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/368/fa7/368fa71e-4c93-4f7e-af15-06776ca07f34&tab=neurodata-item:/processing/ophys/ImageSegmentation|ImageSegmentation
+
+![image](https://github.com/flatironinstitute/neurosift/assets/3679296/86c3b339-4dc4-459f-927c-bfb9ddfb8ee5)
+
+https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/cb2/fc5/cb2fc5d3-3a37-4e1c-bc03-c35cf83db68c&tab=neurodata-item:/processing/ophys/ImageSegmentation|ImageSegmentation
+
+![image](https://github.com/flatironinstitute/neurosift/assets/3679296/fa980819-7f6c-425d-968a-57bc42eaffbc)
+
+GH Issue: https://github.com/flatironinstitute/neurosift/issues/21
+
+**SpatialSeries**
+
+https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/c86/cdf/c86cdfba-e1af-45a7-8dfd-d243adc20ced&tab=neurodata-items:neurodata-item:/acquisition/position_sensor0|SpatialSeries@view:X/Y|/acquisition/position_sensor0&tab-time=0,384,117.50619637750238
+
+![image](https://github.com/flatironinstitute/neurosift/assets/3679296/dfb3e1b8-046d-4390-afac-657f9c3f930c)
+
 **LabeledEvents example**
 
 https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/80d/c44/80dc4460-7652-4b88-97ce-69a7e8be5d60&tab=neurodata-item:/processing/behavior/RewardEventsLinearTrack|LabeledEvents
