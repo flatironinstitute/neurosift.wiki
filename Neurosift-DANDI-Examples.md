@@ -20,14 +20,6 @@ https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s
 
 ---
 
-**LabeledEvents example**
-
-https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/80d/c44/80dc4460-7652-4b88-97ce-69a7e8be5d60&tab=neurodata-item:/processing/behavior/RewardEventsLinearTrack|LabeledEvents
-
-[Here's one with synchronized views](https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/80d/c44/80dc4460-7652-4b88-97ce-69a7e8be5d60&tab=neurodata-items:neurodata-item:/processing/behavior/RewardEventsLinearTrack%7CLabeledEvents@neurodata-item:/processing/behavior/LinearMazePositionTracking/SpatialSeriesRaw%7CSpatialSeries@view:X/Y%7C/processing/behavior/LinearMazePositionTracking/SpatialSeriesRaw)
-
----
-
 **TwoPhotonSeries**
 
 https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/368/fa7/368fa71e-4c93-4f7e-af15-06776ca07f34&tab=neurodata-item:/acquisition/TwoPhotonSeries1|TwoPhotonSeries&tab-time=10.098519662000001,6361.5098989352,750.7224614147053
@@ -84,6 +76,8 @@ https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s
 https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/80d/c44/80dc4460-7652-4b88-97ce-69a7e8be5d60&tab=neurodata-item:/processing/behavior/RewardEventsLinearTrack|LabeledEvents&tab-time=5731.0227,10222.015166753623,9596.949592555065
 
 ![image](https://github.com/flatironinstitute/neurosift/assets/3679296/4c38c138-411a-4330-a1c2-aef199daf3a0)
+
+[Here's one with synchronized views](https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/80d/c44/80dc4460-7652-4b88-97ce-69a7e8be5d60&tab=neurodata-items:neurodata-item:/processing/behavior/RewardEventsLinearTrack%7CLabeledEvents@neurodata-item:/processing/behavior/LinearMazePositionTracking/SpatialSeriesRaw%7CSpatialSeries@view:X/Y%7C/processing/behavior/LinearMazePositionTracking/SpatialSeriesRaw)
 
 ---
 
