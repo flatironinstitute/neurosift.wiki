@@ -113,6 +113,16 @@ https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s
 
 ---
 
+**Browse NWB File**
+
+https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/c86/cdf/c86cdfba-e1af-45a7-8dfd-d243adc20ced
+
+![image](https://github.com/flatironinstitute/neurosift/assets/3679296/0b60c1d7-751d-431e-ba34-0d91204b5b3b)
+
+![image](https://github.com/flatironinstitute/neurosift/assets/3679296/0dbacded-4d6f-4593-9009-0560b40d7c21)
+
+---
+
 DANDISET: [000003 0.230629.1955](https://gui.dandiarchive.org/#/dandiset/000003/0.230629.1955) 
 
 [sub-YutaMouse33](https://gui.dandiarchive.org/#/dandiset/000003/0.230629.1955/files?location=sub-YutaMouse33)/sub-YutaMouse33_ses-YutaMouse33-150222_behavior+ecephys.nwb
