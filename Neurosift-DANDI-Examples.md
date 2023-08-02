@@ -184,3 +184,15 @@ https://dandiarchive.org/dandiset/000231/0.220904.1554/files?location=sub-219CR%
 
 This one does not (avi format)
 https://dandiarchive.org/dandiset/000568/0.230705.1633/files?location=sub-fCamk1%2Fsub-fCamk1_ses-fCamk1-200827-sess9-no-raw-data_behavior%2Becephys%2Bimage%2Bogen
+
+---
+
+**Frank lab example**
+
+https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/645/10d/64510d67-fab1-45ab-abc3-b18c9738412c
+
+DANDISET: [000115 0.210914.1732](https://gui.dandiarchive.org/#/dandiset/000115/0.210914.1732) 
+
+[sub-despereaux](https://gui.dandiarchive.org/#/dandiset/000115/0.210914.1732/files?location=sub-despereaux)/sub-despereaux_ses-despereaux-03_behavior+ecephys.nwb
+
+Gillespie et al (2021) Hippocampal replay reflects specific past experiences rather than a plan for subsequent choice
