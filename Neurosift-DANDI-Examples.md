@@ -128,6 +128,7 @@ Example of true/false response
 https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/dba/4f5/dba4f5a2-0497-4c99-800b-beab999ded30
 
 timestamp_lick and timestamp_reward - only one category "1"
+You can see the licking after each reward.
 https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/5bb/122/5bb122c4-91ad-4dee-9bd7-6171c201d175
 
 lick_times - only one category "true"
