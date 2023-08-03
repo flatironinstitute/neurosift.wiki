@@ -67,7 +67,7 @@ https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s
 
 https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/c86/cdf/c86cdfba-e1af-45a7-8dfd-d243adc20ced&tab=neurodata-item:/acquisition/ElectricalSeries|ElectricalSeries&tab-time=0,0.05385543094453243,0.009716474540105546
 
-![image](https://github.com/flatironinstitute/neurosift/assets/3679296/0beb2467-0423-4e8d-9b7e-a332cbabe24f)
+![image](https://github.com/flatironinstitute/neurosift/assets/3679296/7a552496-b2a5-462b-bbf4-bf85de966a4c)
 
 ---
 
