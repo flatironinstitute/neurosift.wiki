@@ -189,6 +189,9 @@ https://dandiarchive.org/dandiset/000231/0.220904.1554/files?location=sub-219CR%
 This one does not (avi format)
 https://dandiarchive.org/dandiset/000568/0.230705.1633/files?location=sub-fCamk1%2Fsub-fCamk1_ses-fCamk1-200827-sess9-no-raw-data_behavior%2Becephys%2Bimage%2Bogen
 
+Here's an example that refers to external .mp4 files
+https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/84b/0c1/84b0c1d5-0ccc-45af-95bf-c35777e3392e
+
 ---
 
 **Frank lab example**
