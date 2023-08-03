@@ -61,6 +61,10 @@ See: https://github.com/flatironinstitute/neurosift/issues/93
 Here's the one Cody uses as a reference:
 https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/14a/556/14a55630-cce3-4318-913a-d6d637ac9f4b&tab=view:PSTH%7C/intervals/trials
 
+Here's another interesting example where the neural responses to wheel movements are very significant
+
+https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/84b/0c1/84b0c1d5-0ccc-45af-95bf-c35777e3392e&tab=view:PSTH|/processing/behavior/WheelMovementIntervals
+
 ---
 
 **ElectricalSeries**
