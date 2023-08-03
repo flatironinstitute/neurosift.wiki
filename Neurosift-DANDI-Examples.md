@@ -117,6 +117,23 @@ https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s
 
 ---
 
+**BehavioralEvents**
+
+Example of true/false response
+https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/dba/4f5/dba4f5a2-0497-4c99-800b-beab999ded30
+
+timestamp_lick and timestamp_reward - only one category "1"
+https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/5bb/122/5bb122c4-91ad-4dee-9bd7-6171c201d175
+
+lick_times - only one category "true"
+https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/eed/3ed/eed3ed78-e076-468a-b48f-0d3f4ee0319c
+
+Many series (14) - one category "1"
+delay_start_times, delay_stop_times, go_start_times, go_stop_times, left_lick_times, photostim_start_times, presample_start_times, ...
+https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/b21/4e2/b214e256-3259-48f3-b11e-ec766dfe0031
+
+---
+
 **Browse NWB File**
 
 https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/c86/cdf/c86cdfba-e1af-45a7-8dfd-d243adc20ced
