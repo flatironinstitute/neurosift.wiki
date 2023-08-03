@@ -119,6 +119,11 @@ https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s
 
 **BehavioralEvents**
 
+Gillespie et al (2021)
+Many series, 2 categories (0, 1)
+Rbeam, Rlight, Rpump, Wbeam, Wlight, Wpump, arm1beam, ...
+https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/645/10d/64510d67-fab1-45ab-abc3-b18c9738412c
+
 Example of true/false response
 https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/dba/4f5/dba4f5a2-0497-4c99-800b-beab999ded30
 
