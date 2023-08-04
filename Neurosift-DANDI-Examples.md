@@ -40,6 +40,10 @@ https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s
 
 **TimeIntervals**
 
+https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/cae/e8f/caee8f64-ebeb-439d-a3f4-e3380699b49f&tab=neurodata-item:/intervals/trials|TimeIntervals
+
+![image](https://github.com/flatironinstitute/neurosift/assets/3679296/dbfa073d-c89a-4967-8a41-169129f13969)
+
 https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/368/fa7/368fa71e-4c93-4f7e-af15-06776ca07f34&tab=neurodata-item:/intervals/Clip|TimeIntervals
 
 ![image](https://github.com/flatironinstitute/neurosift/assets/3679296/c403b761-677a-4a9f-8f67-e65d5dbaca4e)
