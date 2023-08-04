@@ -119,24 +119,30 @@ https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s
 
 **BehavioralEvents**
 
-Gillespie et al (2021)
-Many series, 2 categories (0, 1)
-Rbeam, Rlight, Rpump, Wbeam, Wlight, Wpump, arm1beam, ...
-https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/645/10d/64510d67-fab1-45ab-abc3-b18c9738412c
+Gillespie et al (2021) Many series, 2 categories (0, 1) Rbeam, Rlight, Rpump, Wbeam, Wlight, Wpump, arm1beam, ... 
 
-Example of true/false response
-https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/dba/4f5/dba4f5a2-0497-4c99-800b-beab999ded30
+https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/645/10d/64510d67-fab1-45ab-abc3-b18c9738412c&tab=neurodata-item:/processing/behavior/behavioral_events|BehavioralEvents
 
-timestamp_lick and timestamp_reward - only one category "1"
-You can see the licking after each reward.
-https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/5bb/122/5bb122c4-91ad-4dee-9bd7-6171c201d175
+![Image](https://github.com/flatironinstitute/neurosift/assets/3679296/4fd56218-ab89-450f-8968-40af8a8edb5c)
 
-lick_times - only one category "true"
-https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/eed/3ed/eed3ed78-e076-468a-b48f-0d3f4ee0319c
 
-Many series (14) - one category "1"
-delay_start_times, delay_stop_times, go_start_times, go_stop_times, left_lick_times, photostim_start_times, presample_start_times, ...
-https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/b21/4e2/b214e256-3259-48f3-b11e-ec766dfe0031
+Example of true/false response:
+
+https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/dba/4f5/dba4f5a2-0497-4c99-800b-beab999ded30&tab=neurodata-item:/processing/behavior/BehavioralEvents.response|BehavioralEvents&tab-time=223.73317440998176,343.4894932966775,263.48794255314124
+
+![Image](https://github.com/flatironinstitute/neurosift/assets/3679296/8faea292-53a5-4c2f-b6a3-916c5e6962a1)
+
+timestamp_lick and timestamp_reward - only one category "1". You can see the licking after each reward.
+
+https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/5bb/122/5bb122c4-91ad-4dee-9bd7-6171c201d175&tab=neurodata-item:/processing/behavior/BehavioralEvents|BehavioralEvents&tab-time=726.747348512647,797.6914262994173,726.747348512647
+
+![Image](https://github.com/flatironinstitute/neurosift/assets/3679296/f6ee0e83-041e-44b4-bac8-e16e48b1c280)
+
+Many series (14) - one category "1" delay_start_times, delay_stop_times, go_start_times, go_stop_times, left_lick_times, photostim_start_times, presample_start_times, ...
+
+https://flatironinstitute.github.io/neurosift/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/b21/4e2/b214e256-3259-48f3-b11e-ec766dfe0031&tab=neurodata-item:/acquisition/BehavioralEvents|BehavioralEvents&tab-time=988.8964941022433,1161.3496320166369,1062.4406013968776
+
+![Image](https://github.com/flatironinstitute/neurosift/assets/3679296/767e7cea-ca27-4006-8e9a-b88437f871b5)
 
 ---
 
