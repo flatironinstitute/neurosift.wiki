@@ -81,7 +81,6 @@ with pynwb.NWBHDF5IO(file=client, mode="r") as io:
 ```
 
 ### Edit a .nwb.lindi.json file using pynwb or other tools
-### Edit a .nwb.lindi.json file using pynwb or other tools
 
 ```python
 import json
@@ -104,7 +103,6 @@ with open('new.nwb.lindi.json', 'w') as f:
     f.write(json.dumps(rfs_new, indent=2, sort_keys=True))
 ```
 
-### Add datasets to a .nwb.lindi.json file using a local staging area
 ### Add datasets to a .nwb.lindi.json file using a local staging area
 
 ```python
