@@ -53,12 +53,6 @@ https://neurosift.app/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/f7
 
 ![image](https://github.com/flatironinstitute/neurosift/assets/3679296/6ba00e08-f165-49bd-8b13-f67538893d66)
 
-## Autocorrelograms
-
-https://neurosift.app/?p=/nwb&dandisetId=213569&dandisetVersion=draft&staging=1&url=https://api-staging.dandiarchive.org/api/assets/9b372ad4-a3f8-4d95-bda7-dc56637c8873/download/&st=lindi&tab=view:Autocorrelograms|/units
-
-![image](https://github.com/flatironinstitute/neurosift/assets/3679296/4bc3a8f5-ef11-4a8a-abee-d04c8c717b74)
-
 ## BehavioralEvents
 
 https://neurosift.app/?p=/nwb&dandisetId=000115&dandisetVersion=0.210914.1732&url=https://api.dandiarchive.org/api/assets/6df57370-9de8-4514-82f3-65d0f0528cde/download/&tab=neurodata-item:/processing/behavior/behavioral_events|BehavioralEvents
@@ -94,10 +88,12 @@ https://neurosift.app/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/36
 
 ![image](https://github.com/flatironinstitute/neurosift/assets/3679296/846496ca-83e2-4bc5-b819-3431f2a4e612)
 
-
-
-
-
 ## Dendro Integration - supplemental NWB files with derived objects
 
+https://neurosift.app/?p=/nwb&dandisetId=213569&dandisetVersion=draft&staging=1&url=https://api-staging.dandiarchive.org/api/assets/9b372ad4-a3f8-4d95-bda7-dc56637c8873/download/&st=lindi&tab=view:Autocorrelograms|/units
 
+![image](https://github.com/flatironinstitute/neurosift/assets/3679296/4bc3a8f5-ef11-4a8a-abee-d04c8c717b74)
+
+## Please star us on GitHub!
+
+https://github.com/flatironinstitute/neurosift
