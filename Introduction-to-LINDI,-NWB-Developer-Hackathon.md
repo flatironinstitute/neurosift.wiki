@@ -1,5 +1,7 @@
 # Introduction to LINDI
 
+Jeremy Magland, Ryan Li, Oliver Ruebel
+
 NWB Developer Hackathon, DataJoint Headquarters, April 2024
 
 ## What is LINDI (Linked Data Interface)?
