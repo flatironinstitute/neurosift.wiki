@@ -35,4 +35,18 @@ https://neurosift.app/?p=/nwb&dandisetId=000409&dandisetVersion=draft&url=https:
 
 ![image](https://github.com/flatironinstitute/neurosift/assets/3679296/716cc827-d064-4e70-ab53-c611cda4de59)
 
+## Raw View
+
+![image](https://github.com/flatironinstitute/neurosift/assets/3679296/17002c3e-3062-4692-b71c-6014c87ce7ad)
+
+## Specifications View
+
+![image](https://github.com/flatironinstitute/neurosift/assets/3679296/22a6cfde-bbe6-44b3-b62f-91bc78a7bad4)
+
+## Annotations (experimental)
+
+![image](https://github.com/flatironinstitute/neurosift/assets/3679296/de386dfe-b004-4486-bb5a-c2a401fdc0f6)
+
+## Dendro Integration - supplemental NWB files with derived objects
+
 
