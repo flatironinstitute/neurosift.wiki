@@ -83,6 +83,12 @@ https://neurosift.app/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/36
 
 ![image](https://github.com/flatironinstitute/neurosift/assets/3679296/26fd89a3-c9bc-457b-aae7-b3528b16d7ef)
 
+## Synchronized Views
+
+https://neurosift.app/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/ce3/8ff/ce38ff33-019b-4d8c-ad0b-cadbb4c227a9&dandisetId=000582&dandisetVersion=draft&tab=neurodata-items:view:X/Y%7C/processing/behavior/Position/SpatialSeriesLED1@neurodata-item:/processing/behavior/Position/SpatialSeriesLED1%7CSpatialSeries@view:DirectRasterPlot%7C/units@neurodata-item:/acquisition/ElectricalSeries%7CElectricalSeries
+
+![image](https://github.com/flatironinstitute/neurosift/assets/3679296/8f74942c-4995-42b0-9433-dedccd20c926)
+
 
 ## Other Views
 
