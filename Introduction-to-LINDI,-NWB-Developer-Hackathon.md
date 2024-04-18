@@ -24,6 +24,10 @@ This project was inspired by [kerchunk](https://github.com/fsspec/kerchunk) and 
 * Add datasets to a .nwb.lindi.json file using a local staging area.
 * Upload a .nwb.lindi.json file to a cloud storage service such as DANDI.
 
+## DANDI Integration (WIP)
+
+![image](https://github.com/flatironinstitute/neurosift/assets/3679296/2f3be2f5-0f30-443a-be5a-96e11cd884f7)
+
 ### Represent a remote NWB/HDF5 file as a .nwb.lindi.json file
 
 ```python
