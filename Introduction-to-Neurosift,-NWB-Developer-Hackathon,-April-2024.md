@@ -47,6 +47,57 @@ https://neurosift.app/?p=/nwb&dandisetId=000409&dandisetVersion=draft&url=https:
 
 ![image](https://github.com/flatironinstitute/neurosift/assets/3679296/de386dfe-b004-4486-bb5a-c2a401fdc0f6)
 
+## Peri-stimulus Time Histogram
+
+https://neurosift.app/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/f76/b9f/f76b9f7e-38ed-43fb-8fd0-4cc272fcd8bd&dandisetId=000409&dandisetVersion=draft&tab=view:PSTH%7C/intervals/trials&tab-time=undefined,undefined,undefined
+
+![image](https://github.com/flatironinstitute/neurosift/assets/3679296/6ba00e08-f165-49bd-8b13-f67538893d66)
+
+## Autocorrelograms
+
+https://neurosift.app/?p=/nwb&dandisetId=213569&dandisetVersion=draft&staging=1&url=https://api-staging.dandiarchive.org/api/assets/9b372ad4-a3f8-4d95-bda7-dc56637c8873/download/&st=lindi&tab=view:Autocorrelograms|/units
+
+![image](https://github.com/flatironinstitute/neurosift/assets/3679296/4bc3a8f5-ef11-4a8a-abee-d04c8c717b74)
+
+## BehavioralEvents
+
+https://neurosift.app/?p=/nwb&dandisetId=000115&dandisetVersion=0.210914.1732&url=https://api.dandiarchive.org/api/assets/6df57370-9de8-4514-82f3-65d0f0528cde/download/&tab=neurodata-item:/processing/behavior/behavioral_events|BehavioralEvents
+
+![image](https://github.com/flatironinstitute/neurosift/assets/3679296/e794b78b-3aba-4316-8b5a-79fa8b680f86)
+
+## Spike Raster Plot
+
+https://neurosift.app/?p=/nwb&dandisetId=000946&dandisetVersion=draft&url=https://api.dandiarchive.org/api/assets/3764f5c5-0d06-4f24-9bf2-d2849b1e9d0c/download/&tab=view:DirectRasterPlot|/units
+
+![image](https://github.com/flatironinstitute/neurosift/assets/3679296/22df6156-9097-4f15-b469-cf7ea4a1339c)
+
+## DynamicTable
+
+https://neurosift.app/?p=/nwb&url=https://api.dandiarchive.org/api/assets/58703c97-c0a9-4736-b684-73c85c1a444a/download/&dandisetId=000021&dandisetVersion=draft&tab=neurodata-item:/intervals/drifting_gratings_presentations|TimeIntervals
+
+![image](https://github.com/flatironinstitute/neurosift/assets/3679296/d156e3eb-b899-4c76-93e5-7c7f01ef3975)
+
+## ElectricalSeries
+
+https://neurosift.app/?p=/nwb&dandisetId=000409&dandisetVersion=draft&url=https://api.dandiarchive.org/api/assets/c04f6b30-82bf-40e1-9210-34f0bcd8be24/download/&tab=neurodata-item:/acquisition/ElectricalSeriesAp|ElectricalSeries
+
+![image](https://github.com/flatironinstitute/neurosift/assets/3679296/4ab258dc-fe64-4650-b8ed-2eb22048c6d9)
+
+## ImageSegmentation
+
+https://neurosift.app/?p=/nwb&url=https://dandiarchive.s3.amazonaws.com/blobs/368/fa7/368fa71e-4c93-4f7e-af15-06776ca07f34&tab=neurodata-item:/processing/ophys/ImageSegmentation|ImageSegmentation
+
+![image](https://github.com/flatironinstitute/neurosift/assets/3679296/26fd89a3-c9bc-457b-aae7-b3528b16d7ef)
+
+
+## Other Views
+
+![image](https://github.com/flatironinstitute/neurosift/assets/3679296/846496ca-83e2-4bc5-b819-3431f2a4e612)
+
+
+
+
+
 ## Dendro Integration - supplemental NWB files with derived objects
 
 
